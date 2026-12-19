@@ -1,0 +1,101 @@
+Sample,ID,Text,Actual,ChatGPT,NB,Word_LR,Char_LR
+1,623,Traffic Police: Apki gari ka E-Challan generate ho gaya h. Amount # Lakh PKR. Akhri tareekh se pehle PSCA app k zariye pay karin.,0,0,1,0,0
+2,92,FBR ki taraf se apka SadaPay account freeze kr dia gya hai. Unblock krwane k lie abhi OTP OTP bataen.,1,1,1,1,1
+3,549,Salary of #### PKR has been credited to your HBL acc. Thank you.,0,0,0,0,0
+4,978,"Salary of ##,### PKR has been credited to your HBL acount. Thank you.",0,0,0,0,0
+5,98,Apka Allied Bank ka acount suspicious activity ki waja se block ho gaya ha. Abhi pin code dain ########## par warna acount hamesha k liye band ho jaye ga.,1,1,1,1,1
+6,297,"Mubarak ho! Inaam Ghar main apka ##,### ka inam lga ha. Apna inam hasil krne k lie apna Allied Bank pin is number par send krin.",1,1,1,1,1
+7,397,"Moaziz sarif, apka Jeeto Pakistan ki taraf se ##### PKR ka inaam nikla hai. Taseeq k liye ########## par details send krain.",1,1,1,1,1
+8,570,Easypaisa: Aap ne successfully ##### PKR transfer kar diye hain. Trx ID: ########.,0,0,0,0,0
+9,301,Apka State Bank acount hack hone ka khatra h. Apna password change krne k lie abhi is number par sms karin.,1,1,1,1,1
+10,232,Salary of ##### PKR has been credited to your HBL account. Thank you.,0,0,0,0,0
+11,578,Easypaisa: Aap ne successfully ##### PKR transfer kar diye han. Trx ID: ########.,0,0,0,0,0
+12,363,"Your State Bank OTP for online transaction is ########. Do not share this OTP with anyone, not even bank staff.",0,0,1,0,0
+13,621,Easypaisa: Aap ne successfully ##### PKR transfer kar diye hain. Trx ID: ########.,0,0,0,0,0
+14,914,"Your NayaPay OTP for online transaction is ########. Do not share this OTP with anyone, not even bank staff.",0,0,1,0,0
+15,16,"Dear Consumer, apka is mahine ka IESCO ka bill ### PKR hai. Due date guzarne se pehle ada karein.",0,0,0,0,0
+16,618,"Dear Consumer, apka is mahine ka WASA ka bill ### PKR h. Due date guzarne se pehle ada krn.",0,0,0,0,0
+17,168,Easypaisa: Aap ne successfully # Lakh PKR transfer kar diye hain. Trx ID: ########.,0,0,0,0,0
+18,556,"Your UBL OTP for online transaction is ########. Do not share this OTP with anyone, not even bank staff.",0,0,1,0,0
+19,25,"Moaziz sarif, apka Jeeto Pakistan ki taraf se ##### PKR ka inaam nikla hai. Taseeq k liye ########## par details send krain.",1,1,1,1,1
+20,746,"Your JazzCash OTP for online transaction is ########. Do not share this OTP with anyone, not even bank staff.",0,0,1,0,0
+21,316,Aap k JazzCash acc se #### PKR ki deduction hui ha tax ki madd mein.,0,0,1,1,0
+22,241,Apka State Bank ka account suspicious activity ki waja se block ho gaya hai. Abhi call karein ########## par warna account hamesha k liye band ho jaye ga.,1,1,1,0,0
+23,184,Aap k HBL acc se ##### PKR ki deduction hui ha tax ki madd mein.,0,0,1,1,0
+24,759,"Moaziz sarif, apka Ehsaas Program ki taraf se ### PKR ka inaam nikla hai. Taseeq k liye ########## par call karein.",1,1,1,1,1
+25,486,Aap k JazzCash acount se ##### PKR ki deduction hui h tax ki madd mein.,0,0,1,1,0
+26,561,Easypaisa: Aap ne successfully ### PKR transfer kar diye hain. Trx ID: ########.,0,0,0,0,0
+27,812,"Your Allied Bank OTP for online transaction is ########. Do not share this OTP with anyone, not even bank staff.",0,0,1,0,0
+28,261,"Dear Customer, Apke MCB account me ### PKR deposit hue hain. Available Balance: ### PKR.",0,0,0,0,0
+29,235,Salary of #### PKR has been credited to your Meezan Bank acount. Thank you.,0,0,0,0,0
+30,174,"Dear Customer, Apke NayaPay acount me # Lakh PKR deposit hue hn. Available Balance: # Lakh PKR.",0,0,0,0,0
+31,498,Apka MCB ka account tax jama na krwane ki waja se block ho gaya hai. Abhi sms karin ########## par warna account hamesha k liye band ho jaye ga.,1,1,1,1,1
+32,75,"Dear Consumer, apka is mahine ka PTCL ka bill #### PKR hai. Due date guzarne se pehle ada karein.",0,0,0,0,0
+33,254,FBR ki taraf se apka HBL account freeze kr dia gya hai. Unblock krwane k lie abhi OTP details send krain.,1,1,1,1,1
+34,128,Easypaisa: Aap ne successfully ##### PKR transfer kar diye hain. Trx ID: ########.,0,0,0,0,0
+35,741,Apka SadaPay acount hack hone ka khatra h. Apna password change krne k lie abhi is number par rabta krein.,1,1,1,1,1
+36,562,Aap k HBL account se ##### PKR ki deduction hui hai tax ki madd mein.,0,0,1,1,1
+37,915,Salary of #### PKR has been credited to your JazzCash account. Thank you.,0,0,0,0,0
+38,240,"Mubarak ho! Jeeto Pakistan main apka ##,### ka inam lga ha. Apna inam hasil krne k lie apna Allied Bank pin is number par send krin.",1,1,1,1,1
+39,233,"Dear Customer, Apke Allied Bank account me ##### PKR deposit hue hain. Available Balance: ##### PKR.",0,0,0,0,0
+40,951,Apka UBL account hack hone ka khatra hai. Apna password change krne k lie abhi is number par details send krain.,1,1,1,1,1
+41,815,"Dear Customer, Apke JazzCash account me # Lakh PKR deposit hue hain. Available Balance: # Lakh PKR.",0,0,0,0,0
+42,134,Apka MCB ka account suspicious activity ki waja se block ho gaya hai. Abhi details send krain ########## par warna account hamesha k liye band ho jaye ga.,1,1,1,1,1
+43,28,Easypaisa: Aap ne successfully # Lakh PKR transfer kar diye hain. Trx ID: ########.,0,0,0,0,0
+44,43,FBR ki taraf se apka JazzCash acc freeze kr dia gya ha. Unblock krwane k lie abhi OTP call kren.,1,1,1,1,1
+45,258,Easypaisa: Aap ne successfully ### PKR transfer kar diye hain. Trx ID: ########.,0,0,0,0,0
+46,511,"Dear Customer, Apke NayaPay account me ##### PKR deposit hue hain. Available Balance: ##### PKR.",0,0,0,0,0
+47,72,Mubarak ho! Benazir Income Support main apka #### ka inam lga ha. Apna inam hasil krne k lie apna MCB pin is number par send krin.,1,1,1,1,1
+48,203,"Your State Bank OTP for online transaction is ########. Do not share this OTP with anyone, not even bank staff.",0,0,1,0,0
+49,56,Traffic Police: Apki gari ka E-Challan generate ho gaya h. Amount # Lakh PKR. Akhri tareekh se pehle PSCA app k zariye pay krn.,0,0,0,0,0
+50,679,Apka Meezan Bank ka account suspicious activity ki waja se block ho gaya hai. Abhi call karein ########## par warna account hamesha k liye band ho jaye ga.,1,1,1,0,0
+51,709,"Bha apke number par ghalti se mere #### rs aa gaye han easypaisa me, please wapis bhej dain shukar guzar hunga.",1,1,0,0,0
+52,139,"Moaziz sarif, apka Ehsaas Program ki taraf se ##,### PKR ka inaam nikla h. Taseeq k liye ########## par sms karin.",1,1,1,1,1
+53,912,FBR ki taraf se apka JazzCash account freeze kr dia gya hai. Unblock krwane k lie abhi OTP call karein.,1,1,1,1,1
+54,264,"Your SadaPay OTP for online transaction is ########. Do not share this OTP with anyone, not even bank staff.",0,0,1,0,0
+55,770,Aap k Allied Bank account se #### PKR ki deduction hui hai tax ki madd mein.,0,0,1,1,0
+56,34,"Your HBL OTP for online transaction is ########. Do not share this OTP with anyone, not even bank staff.",0,0,1,0,0
+57,916,"Moaziz sarif, apka Ehsaas Program ki taraf se # Lakh PKR ka inaam nikla hai. Taseeq k liye ########## par call karein.",1,1,1,1,1
+58,377,"Dear Customer, apka ATM card suspend kar dia gya ha. Apni details update krne k liye is link [LINK] pr click krain.",1,1,1,0,1
+59,267,"Dear Consumer, apka is mahine ka K-Electric ka bill ##,### PKR hai. Due date guzarne se pehle ada karein.",0,0,0,0,0
+60,207,"Moaziz sarif, apka Ehsaas Program ki taraf se ##### PKR ka inaam nikla hai. Taseeq k liye ########## par rabta krein.",1,1,1,1,1
+61,331,"Your NayaPay OTP for online transaction is ########. Do not share this OTP with anyone, not even bank staff.",0,0,1,0,0
+62,158,Salary of #### PKR has been credited to your NayaPay acount. Thank you.,0,0,0,0,0
+63,475,"Moaziz sarif, apka Jeeto Pakistan ki taraf se #### PKR ka inaam nikla hai. Taseeq k liye ########## par sms karin.",1,1,1,1,1
+64,806,"Dear Customer, Apke HBL account me #### PKR deposit hue hain. Available Balance: #### PKR.",0,0,0,0,0
+65,13,"Your SadaPay OTP for online transaction is ########. Do not share this OTP with anyone, not even bank staff.",0,0,1,0,0
+66,565,"Your HBL OTP for online transaction is ########. Do not share this OTP with anyone, not even bank staff.",0,0,1,0,0
+67,935,"Easypaisa: Aap ne successfully ##,### PKR transfer kar diye hain. Trx ID: ########.",0,0,0,0,0
+68,458,"Easypaisa: Aap ne successfully ##,### PKR transfer kar diye han. Trx ID: ########.",0,0,0,0,0
+69,744,"Your State Bank OTP for online transaction is ########. Do not share this OTP with anyone, not even bank staff.",0,0,1,0,0
+70,245,Easypaisa: Aap ne successfully #### PKR transfer kar diye hain. Trx ID: ########.,0,0,0,0,0
+71,796,Mubarak ho! Jeeto Pakistan main apka ##### ka inam lga ha. Apna inam hasil krne k lie apna SadaPay pin is number par send krin.,1,1,1,1,1
+72,457,Aap ka SadaPay debit card ATM par use hua ha. Amount: #### PKR. Agar yeh aap ne nahi kiya toh helpline par call karin.,0,0,1,0,0
+73,900,"Dear Consumer, apka is mahine ka K-Electric ka bill #### PKR hai. Due date guzarne se pehle ada karein.",0,0,0,0,0
+74,910,Mubarak ho! Ehsaas Program main apka ##### ka inam lga ha. Apna inam hasil krne k lie apna Easypaisa pin is number par send krin.,1,1,1,1,1
+75,99,Easypaisa: Aap ne successfully #### PKR transfer kar diye hain. Trx ID: ########.,0,0,0,0,0
+76,114,"Moaziz sarif, apka Ehsaas Program ki taraf se #### PKR ka inaam nikla hai. Taseeq k liye ########## par sms karin.",1,1,1,1,1
+77,310,"Moaziz sarif, apka BISP ki taraf se ##,### PKR ka inaam nikla hai. Taseeq k liye ########## par rabta krein.",1,1,1,1,1
+78,862,Apka HBL ka account KYC update na hone ki waja se block ho gaya hai. Abhi pin code dain ########## par warna account hamesha k liye band ho jaye ga.,1,1,1,1,1
+79,119,Apka MCB ka account suspicious activity ki waja se block ho gaya hai. Abhi rabta krein ########## par warna account hamesha k liye band ho jaye ga.,1,1,1,1,1
+80,182,"Moaziz sarif, apka Ehsaas Program ki taraf se #### PKR ka inaam nikla hai. Taseeq k liye ########## par call karein.",1,1,1,1,1
+81,811,"Mubarak ho! Ehsaas Program main apka ##,### ka inam lga ha. Apna inam hasil krne k lie apna MCB pin is number par send krin.",1,1,1,1,1
+82,480,"Moaziz sarif, apka Jeeto Pakistan ki taraf se ##### PKR ka inaam nikla hai. Taseeq k liye ########## par sms karin.",1,1,1,1,1
+83,284,"Mubarak ho! Benazir Income Support main apka ##,### ka inam lga ha. Apna inam hasil krne k lie apna Easypaisa pin is number par send krin.",1,1,1,1,1
+84,309,"Your Meezan Bank OTP for online transaction is ########. Do not share this OTP with anyone, not even bank staff.",0,0,1,0,0
+85,479,"Dear Customer, Apke Allied Bank account me #### PKR deposit hue hain. Available Balance: #### PKR.",0,0,0,0,0
+86,958,"Dear Customer, Apke Allied Bank account me ##,### PKR deposit hue hain. Available Balance: ##,### PKR.",0,0,0,0,0
+87,972,Salary of ##### PKR has been credited to your State Bank acc. Thank you.,0,0,0,0,0
+88,442,Apka State Bank ka account tax jama na krwane ki waja se block ho gaya hai. Abhi call karein ########## par warna account hamesha k liye band ho jaye ga.,1,1,1,0,1
+89,143,"Dear Customer, Apke Allied Bank acc me #### PKR deposit hue hn. Available Balance: #### PKR.",0,0,0,0,0
+90,540,"Salary of ##,### PKR has been credited to your NayaPay acount. Thank you.",0,0,0,0,0
+91,364,Apka State Bank account hack hone ka khatra hai. Apna password change krne k lie abhi is number par sms karin.,1,1,1,1,1
+92,887,Easypaisa: Aap ne successfully # Lakh PKR transfer kar diye hn. Trx ID: ########.,0,0,0,0,0
+93,407,Easypaisa: Aap ne successfully ### PKR transfer kar diye hain. Trx ID: ########.,0,0,0,0,0
+94,998,"Your Meezan Bank OTP for online transaction is ########. Do not share this OTP with anyone, not even bank staff.",0,0,1,0,0
+95,161,Mubarak ho! Benazir Income Support main apka ### ka inam lga ha. Apna inam hasil krne k lie apna State Bank pin is number par send krin.,1,1,1,1,1
+96,367,Easypaisa: Aap ne successfully ### PKR transfer kar diye hain. Trx ID: ########.,0,0,0,0,0
+97,106,"Your Easypaisa OTP for online transaction is ########. Do not share this OTP with anyone, not even bank staff.",0,0,1,0,0
+98,907,"Your JazzCash OTP for online transaction is ########. Do not share this OTP with anyone, not even bank staff.",0,0,1,0,0
+99,172,"Your HBL OTP for online transaction is ########. Do not share this OTP with anyone, not even bank staff.",0,0,1,0,0
+100,927,"Moaziz sarif, apka BISP ki taraf se # Lakh PKR ka inaam nikla hai. Taseeq k liye ########## par pin code dain.",1,1,1,1,1

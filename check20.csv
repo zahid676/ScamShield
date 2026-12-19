@@ -1,0 +1,21 @@
+ID,SMS,Your prediction,Actual,Model,Contact
+10,"Salary of ##,### PKR has been credited to your Meezan Bank acount. Thank you.",,0,0,0
+20,Mubarak ho! Ehsaas Program main apka ##### ka inam lga ha. Apna inam hasil krne k lie apna Allied Bank pin is number par send krin.,,1,1,0
+30,Mubarak ho! Benazir Income Support main apka ##### ka inam lga ha. Apna inam hasil krne k lie apna HBL pin is number par send krin.,,1,1,0
+53,Mubarak ho! Ehsaas Program main apka #### ka inam lga ha. Apna inam hasil krne k lie apna Meezan Bank pin is number par send krin.,,1,1,0
+54,"Dear Customer, Apke Meezan Bank account me ##,### PKR deposit hue hain. Available Balance: ##,### PKR.",,0,0,0
+61,Mubarak ho! Ehsaas Program main apka ##### ka inam lga ha. Apna inam hasil krne k lie apna UBL pin is number par send krin.,,1,1,0
+63,"Dear Customer, Apke MCB account me ##### PKR deposit hue hain. Available Balance: ##### PKR.",,0,0,0
+64,Mubarak ho! Benazir Income Support main apka ### ka inam lga ha. Apna inam hasil krne k lie apna Meezan Bank pin is number par send krin.,,1,1,0
+66,Salary of ##### PKR has been credited to your NayaPay acount. Thank you.,,0,0,0
+72,Mubarak ho! Benazir Income Support main apka #### ka inam lga ha. Apna inam hasil krne k lie apna MCB pin is number par send krin.,,1,1,0
+79,"Moaziz sarif, apka Benazir Income Support ki taraf se ##### PKR ka inaam nikla ha. Taseeq k liye ########## par call krn.",,1,1,0
+82,"Bhai apke number par ghalti se mere #### rs aa gaye hain easypaisa me, please wapis bhej dain shukar guzar hunga.",,1,1,0
+89,"Moaziz sarif, apka Benazir Income Support ki taraf se #### PKR ka inaam nikla hai. Taseeq k liye ########## par call karein.",,1,1,0
+113,"Mubarak ho! Ehsaas Program main apka ##,### ka inam lga ha. Apna inam hasil krne k lie apna Allied Bank pin is number par send krin.",,1,1,0
+114,"Moaziz sarif, apka Ehsaas Program ki taraf se #### PKR ka inaam nikla hai. Taseeq k liye ########## par sms karin.",,1,1,0
+115,"Moaziz sarif, apka Ehsaas Program ki taraf se #### PKR ka inaam nikla hai. Taseeq k liye ########## par OTP bataen.",,1,1,0
+126,"Moaziz sarif, apka Benazir Income Support ki taraf se ##### PKR ka inaam nikla hai. Taseeq k liye ########## par OTP bataen.",,1,1,0
+133,Salary of #### PKR has been credited to your UBL account. Thank you.,,0,0,0
+135,Salary of ### PKR has been credited to your SadaPay acount. Thank you.,,0,0,0
+139,"Moaziz sarif, apka Ehsaas Program ki taraf se ##,### PKR ka inaam nikla h. Taseeq k liye ########## par sms karin.",,1,1,0
